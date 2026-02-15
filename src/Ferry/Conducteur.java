@@ -4,7 +4,7 @@ import java.time.LocalDate;
 import java.util.Date;
 import java.util.Locale;
 
-public class Conducteur extends Voyageur {
+public class  Conducteur extends Voyageur {
     private String numeroDePermis;
 
     public Conducteur(String nom, String prenom, LocalDate dateDeNaissance, String addresse) {
